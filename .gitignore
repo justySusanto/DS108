@@ -1,0 +1,13 @@
+# Bỏ qua môi trường ảo (Rất nặng và không cần thiết)
+venv/
+
+# Bỏ qua toàn bộ dữ liệu (Chỉ giữ lại cấu trúc thư mục rỗng)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Bỏ qua các file rác sinh ra trong quá trình Python chạy
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
